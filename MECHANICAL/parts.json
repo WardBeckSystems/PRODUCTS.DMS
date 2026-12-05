@@ -1,0 +1,29 @@
+{
+ "source": "WBS-CUSTOM / Metal Shop catalogue",
+ "parts": [
+  {
+   "part": "DMS1-FRONT",
+   "name": "Front Panel",
+   "catalogue": "FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "DMS1"
+  },
+  {
+   "part": "DMS1-M2-2",
+   "name": "DMS1 0.625 Nylon Standoff/DEMUX",
+   "catalogue": "DMS1 0.625 NYLON STANDOFF/DEMUX",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "DMS1"
+  },
+  {
+   "part": "DMS1-REAR",
+   "name": "Rear Panel",
+   "catalogue": "REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "DMS1"
+  }
+ ]
+}
