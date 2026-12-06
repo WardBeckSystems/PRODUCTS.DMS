@@ -8,7 +8,7 @@
    plate, test reports and drafting set; xtm4.js models the XTM41 main board that this front panel commands.
 
    How this plugin differs: it does not re-describe the code, it RUNS it. The three firmware versions were assembled
-   from the archive sources with a small MPASM-compatible assembler (siumulation-plugins/tools/dms-mpasm.py); the V102
+   from the archive sources with a small MPASM-compatible assembler (WBSps.ca tools/simulation/dms-mpasm.py); the V102
    result matches DMS1V101.BKX (the MPLAB hex backup in Dms1v102/) word for word: 1094 words, 0 differences.
    A PIC16 core (35 instructions, cycle-exact), the USART, the 93LC66B Microwire EEPROM, the RS-485 driver enable
    and behavioural models of the XTM41 (41v203/41v204 ONLY_DMS1), DEMUX-1 v1.06 and DEMUX-3 v400 run around it.
@@ -749,7 +749,7 @@ function viewNotes(m){ window.__dmsActive=false; const s=S(), ps=s.passStat;
     <li>Start-up times: XTM41 0.25 s, DEMUX-1 0.35 s, DEMUX-3 0.6 s (${inf}, as in dms1.js). 93LC66B write time 4 ms (${inf}; data sheet ≤ 6 ms). RS-485 receiver disabled while the PIC drives (${inf}).</li>
     <li>RAM at power-on: the PIC data sheet gives GPRs as unknown. The “patterns” are deterministic pseudo-random fills. Contact bounce is not modelled: a press is a clean 80 ms low.</li>
     <li>Meter: 0 dB = +4 dBu analog or −20 dBFS digital (INIT: alvl1 64 “+4”, dlvl1 40 “−20”), fast attack, 13 dB/s fall (${inf}).</li></ul>`)
-  +card('Sources',`<ul class="small mono"><li>#DMS #SERIES/XXX - DMS - #OBSOLETE #Archive/PIC VERSIONS/Dms1v100 · Dms1v101 · Dms1v102 (asm, BKX, XRF, ERR, pjt)</li><li>… DMSFRTS.cdr · DMSRear-Demux3.cdr · DMSREAR_CURVE.cdr · DMS1-Functional.cdr · DMS1-obsolete.cdr · DMS1manu*.cdr · DMS1-*Demux3-1.jpg · DMS-1 FRONT.dwg</li><li>XTM4 - #MASTER/…/xtm41/PIC VERSIONS/41v203, 41v204/ONLY_DMS1/41v202.asm</li><li>#DEMUX #SERIES/XXX - DEMUX1 …/v106b/demux-1v106.asm, demux-1.asm · XXX - DEMUX3 …/atmel/v400/demux3_v400.c, v204/demux204.c</li><li>Assembler: siumulation-plugins/tools/dms-mpasm.py</li></ul>`); }
+  +card('Sources',`<ul class="small mono"><li>#DMS #SERIES/XXX - DMS - #OBSOLETE #Archive/PIC VERSIONS/Dms1v100 · Dms1v101 · Dms1v102 (asm, BKX, XRF, ERR, pjt)</li><li>… DMSFRTS.cdr · DMSRear-Demux3.cdr · DMSREAR_CURVE.cdr · DMS1-Functional.cdr · DMS1-obsolete.cdr · DMS1manu*.cdr · DMS1-*Demux3-1.jpg · DMS-1 FRONT.dwg</li><li>XTM4 - #MASTER/…/xtm41/PIC VERSIONS/41v203, 41v204/ONLY_DMS1/41v202.asm</li><li>#DEMUX #SERIES/XXX - DEMUX1 …/v106b/demux-1v106.asm, demux-1.asm · XXX - DEMUX3 …/atmel/v400/demux3_v400.c, v204/demux204.c</li><li>Assembler: WBSps.ca tools/simulation/dms-mpasm.py</li></ul>`); }
 
 SIM.register({
   id:'dms', name:'DMS · DMS-1 front-panel firmware archive ('+SIM.year(2001)+')', duration:1, product:'DMS', year:2001,
